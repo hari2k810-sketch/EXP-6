@@ -70,37 +70,37 @@ In practice, a small residual voltage is observed at the null position due to ca
 
 ## OBSERVATION TABLE
 
-**Input voltage Vin = ______ V      Frequency f = ______ Hz      Null voltage = ______ V**
+**Input voltage Vin = 5V      Frequency f = 1000 Hz      Null voltage = 0 V**
 
 ### A. Positive displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 |1 |7.9 |
+| 2 |2 |15.8 |
+| 3 |3 |23.7 |
+| 4 |4 |31.6 |
+| 5 |5 |39.5 |
+| 6 |6 |47.4 |
+| 7 |7 |55.3 |
+| 8 |8 |63.2 |
+| 9 |9 |71.1 |
+| 10 |10 |79.0 |
 
 ### B. Negative displacement of core
 
 | S. No. | Displacement x (mm) | Output voltage Vo (V) |
 |:---:|:---:|:---:|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 |-1 |-7.9 |
+| 2 |-2 |-15.8 |
+| 3 |-3 |-23.7 |
+| 4 |-4 |-31.6 |
+| 5 |-5 |-39.5 |
+| 6 |-6 |-47.4 |
+| 7 |-7 |-55.3 |
+| 8 |-8 |-63.2 |
+| 9 |-9 |-71.1 |
+| 10 |-10 |-79.0 |
 
 ## FORMULA
 
